@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Pengumpulan Tugas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="menu-toggle" onclick="toggleSidebar()">☰</button>
+
+<div id="sidebar" class="sidebar">
+  <h2>Menu</h2>
+  <a href="index.html">Profil</a>
+  <a href="tugas.html">Tugas</a>
+</div>
+
+<div id="overlay" class="overlay" onclick="toggleSidebar()"></div>
+
+<header>
+  <h1>Pengumpulan Tugas</h1>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h3>Identitas</h3>
+    <p><b>Muhammad Naufal Rifqi</b> | 2403010201 | Kelas H</p>
+  </div>
+
+  <div class="card">
+    <h3>Tambah Tugas</h3>
+    <input id="judul" placeholder="Judul">
+    <input id="matkul" placeholder="Mata Kuliah">
+    <input id="deadline" type="date">
+    <input id="fileTugas" type="file">
+    <button onclick="tambahTugas()">Tambah</button>
+  </div>
+<input id="linkDrive" placeholder="Link Google Drive">
+  <div class="card">
+    <h3>Daftar Tugas</h3>
+    <div id="listTugas"></div>
+  </div>
+
+</div>
+<div id="listTugas"></div>
+<script src="script.js"></script>
+<script type="module" src="script.js"></script>
+</body>
+</html>

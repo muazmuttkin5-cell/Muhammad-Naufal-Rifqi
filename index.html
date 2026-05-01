@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Profil Mahasiswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="menu-toggle" onclick="toggleSidebar()">☰</button>
+
+<div id="sidebar" class="sidebar">
+  <h2>Menu</h2>
+  <a href="index.html">Profil</a>
+<a href="tugas.html">Tugas</a>
+</div>
+
+<div id="overlay" class="overlay" onclick="toggleSidebar()"></div>
+
+<header>
+  <h1>Profil Mahasiswa</h1>
+</header>
+
+<div class="container">
+  <div class="card center">
+    <img src="https://via.placeholder.com/120" class="profile-img" alt="foto">
+    <h2>Muhammad Naufal Rifqi</h2>
+    <p>NIM: 2403010201</p>
+    <p>Kelas: H</p>
+  </div>
+</div>
+<div id="listTugas"></div>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js"></script>
+<script src="script.js"></script>
+<script type="module" src="script.js"></script>
+</body>
+</html>
